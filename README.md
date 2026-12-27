@@ -1,2 +1,9 @@
-# Blood-donation-and-finder-system
-A web-based Blood Donation and Finder System that connects blood donors with people in need of blood. It helps users find donors, search for blood groups, and make blood donation easier and faster.
+# Blood Donation and Finder System
+
+This project helps users find blood donors and makes blood donation easier.
+
+### Main Features
+1. Donor Registration
+2. Search Blood Donors
+3. Blood Group Information
+4. Find Donors Easily
