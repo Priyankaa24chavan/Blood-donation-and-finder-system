@@ -22,3 +22,6 @@ Main Features:
 
 Technologies Used:
 HTML, CSS, JavaScript, Git and GitHub.
+
+Project Status:
+Git and GitHub practical completed successfully.
